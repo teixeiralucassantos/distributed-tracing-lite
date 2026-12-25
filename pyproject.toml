@@ -1,0 +1,20 @@
+[project]
+name = "distributed-tracing-lite"
+version = "1.0.0"
+description = "Rastreamento distribuido leve com spans aninhados e reconstrucao em arvore"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
